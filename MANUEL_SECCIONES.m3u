@@ -1,0 +1,395 @@
+#EXTM3U
+#EXTINF:0 type="favorites" channelId="3731" group="TV ABIERTA", AZTECA UNO
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0cc&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a052.png", AZTECA UNO ird
+http://45.5.117.57:8999/play/a052/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1954" group="TV ABIERTA" logo="https://imgur.com/76pIwxw.png", Las Estrellas
+https://dai.google.com/ssai/event/_e1s_U52SCGL6zTnlTrbVQ/master.m3u8
+#EXTINF:0 type="favorites" channelId="1954" group="TV ABIERTA", ESTRELLAS
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0d4&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="TV ABIERTA", ESTRELLAS HD
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0le&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a0et.png", ESTRELLAS WEB CA
+http://45.5.117.57:8999/play/a0et/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1954" logo="http://45.5.117.57:8999/playlist/tvg-logo/a059.png", LAS ESTRELLAS
+http://45.5.117.57:8999/play/a059/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1954" logo="http://45.5.117.57:8999/playlist/tvg-logo/a0ec.png", LAS ESTRELLAS (CENTROAMERICA)
+http://45.5.117.57:8999/play/a0ec/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1955" group="TV ABIERTA", CANAL 5
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0fl&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="133" group="TV ABIERTA", CANAL 5 HD
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0n6&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2659" logo="http://45.5.117.57:8999/playlist/tvg-logo/a05i.png", Multimedios
+http://45.5.117.57:8999/play/a05i/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="255" group="TV ABIERTA", AZTECA 7
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0fm&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="1951" group="TV ABIERTA", AZTECA 7 HD
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0la&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="TV ABIERTA", IMAGEN
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0d5&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="TV ABIERTA", AZTECA INTER HD
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0n7&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a04u.png", 3 IRD 2032 AZTECA 40
+http://45.5.117.57:8999/play/a04u/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a0e5.png", Azteca Deportes
+http://45.5.117.57:8999/play/a0e5/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO" logo="https://imgur.com/LH6DOKs.png", ESTRELLA TV
+https://estrellatv-roku.amagi.tv/playlist.m3u8
+#EXTINF:0 type="favorites" channelId="1078" name="8 NTV" group="ENTRETENIMIENTO" logo="https://cdn.m3u.cl/logo/642_8_NTV.png", 8 NTV
+https://60417ddeaf0d9.streamlock.net:443/ntv/videontv/playlist.m3u8
+#EXTINF:0 type="favorites" channelId="1208" group="ENTRETENIMIENTO", A&E
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0bv&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="3640" group="ENTRETENIMIENTO", A3 SERIES
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0b0&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="1573" group="ENTRETENIMIENTO", AXN
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a08w&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", C
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0cq&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", DICOVERY CHANNEL
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0ep&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2840" group="ENTRETENIMIENTO", DISCOVERY TURBO
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0c4&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", E¡
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0by&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="1303" group="ENTRETENIMIENTO", FX
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a08x&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", H&H
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0bw&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="291" group="ENTRETENIMIENTO", MC
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0co&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", NATGEO LA
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0cl&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2146" group="ENTRETENIMIENTO", TLR
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0em&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2686" group="ENTRETENIMIENTO", TNT SERIES
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0da&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="3440" group="ENTRETENIMIENTO", VIDEO ROLA
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0b5&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="1201" group="ENTRETENIMIENTO", history 2
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0dj&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="3713" group="ENTRETENIMIENTO", hola tv
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0db&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", once
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0bq&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="3627" group="ENTRETENIMIENTO", 12661 TVC
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0bf&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", 13 teleseries
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0ni&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2690" group="ENTRETENIMIENTO", ADN 40 HD
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0ne&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2501" group="ENTRETENIMIENTO", AMC
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0k8&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", AYM
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0km&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", AYM SPORT HD
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0mk&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="283" group="ENTRETENIMIENTO", CINE LATINO
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0lq&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", CLARO SPORT
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0cm&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", CLICK HD
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0mh&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="1190" group="ENTRETENIMIENTO", COMEDY CENTRAL
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0b3&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="59" group="ENTRETENIMIENTO", DISCOVERY ID
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0ch&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="1961" group="ENTRETENIMIENTO", DISTRITO COMEDIA
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0ou&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", DreamWorks TV Latin America
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0no&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", EDGE
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0nh&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", EL 6
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0bp&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="3750" group="ENTRETENIMIENTO", EXA TV
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0lr&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", FIGTH BOX
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0kr&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", FOX sport 3
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0ox&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="1200" group="ENTRETENIMIENTO", LIFE TIME
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0ci&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="292" group="ENTRETENIMIENTO", MULTI PREMIER
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0cp&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="1694" group="ENTRETENIMIENTO", MULTICANAL
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0lo&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="383" group="ENTRETENIMIENTO", SPACE
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0cg&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="73" group="ENTRETENIMIENTO", SYFY
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0b1&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", TELEMUNDO INTER HD
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0mg&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="67" group="ENTRETENIMIENTO", TLC
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0bx&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", TLN Telenovelas. SD
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0oy&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="3802" group="ENTRETENIMIENTO", TyC SPORTS
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0kw&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="388" group="ENTRETENIMIENTO", UNICABLE
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0ov&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="187" group="ENTRETENIMIENTO", UNIVERSAL
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0bt&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2557" group="ENTRETENIMIENTO", WARNER
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0cf&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", el9nueve SD
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0ow&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2749" group="ENTRETENIMIENTO", fox channel
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a08v&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="ENTRETENIMIENTO", tnt novelas
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0m2&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a050.png", 8 LA LIGA
+http://45.5.117.57:8999/play/a050/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2503" logo="http://45.5.117.57:8999/playlist/tvg-logo/a01m.png", A&E HD
+http://45.5.117.57:8999/play/a01m/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1208" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02w.png", A&E
+http://45.5.117.57:8999/play/a02w/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2501" logo="http://45.5.117.57:8999/playlist/tvg-logo/a018.png", AMC
+http://45.5.117.57:8999/play/a018/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2501" logo="http://45.5.117.57:8999/playlist/tvg-logo/a01n.png", AMC HD
+http://45.5.117.57:8999/play/a01n/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a0gg.png", AMC Series
+http://45.5.117.57:8999/play/a0gg/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1573" logo="http://45.5.117.57:8999/playlist/tvg-logo/a016.png", AXN
+http://45.5.117.57:8999/play/a016/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2246" logo="http://45.5.117.57:8999/playlist/tvg-logo/a04d.png", AXN HD
+http://45.5.117.57:8999/play/a04d/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a00v.png", Adult Swim
+http://45.5.117.57:8999/play/a00v/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="50" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02y.png", Animal Planet
+http://45.5.117.57:8999/play/a02y/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="240" logo="http://45.5.117.57:8999/playlist/tvg-logo/a01j.png", Animal Planet HD
+http://45.5.117.57:8999/play/a01j/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a0gk.png", Atres Series
+http://45.5.117.57:8999/play/a0gk/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="238" logo="http://45.5.117.57:8999/playlist/tvg-logo/a00x.png", Azcorazon
+http://45.5.117.57:8999/play/a00x/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="4774" logo="http://45.5.117.57:8999/playlist/tvg-logo/a00o.png", Canal Claro
+http://45.5.117.57:8999/play/a00o/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a05o.png", Canal Claro HD
+http://45.5.117.57:8999/play/a05o/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="283" logo="http://45.5.117.57:8999/playlist/tvg-logo/a046.png", Cine Latino
+http://45.5.117.57:8999/play/a046/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a05m.png", Claro Sports 1 HD
+http://45.5.117.57:8999/play/a05m/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a05n.png", Claro Sports 2 HD
+http://45.5.117.57:8999/play/a05n/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03z.png", Claro Sports 1 SD
+http://45.5.117.57:8999/play/a03z/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a01s.png", DHE HD
+http://45.5.117.57:8999/play/a01s/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03d.png", DISC THEATHER HD
+http://45.5.117.57:8999/play/a03d/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1961" logo="http://45.5.117.57:8999/playlist/tvg-logo/a055.png", DISTRITO COMEDIA
+http://45.5.117.57:8999/play/a055/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="57" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02x.png", Discovery Channel
+http://45.5.117.57:8999/play/a02x/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="341" logo="http://45.5.117.57:8999/playlist/tvg-logo/a04n.png", Discovery Channel HD
+http://45.5.117.57:8999/play/a04n/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2620" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03x.png", Discovery Home & Health
+http://45.5.117.57:8999/play/a03x/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a04r.png", Discovery ID HD
+http://45.5.117.57:8999/play/a04r/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2840" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03w.png", Discovery Turbo
+http://45.5.117.57:8999/play/a03w/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2890" logo="http://45.5.117.57:8999/playlist/tvg-logo/a04o.png", Discovery World HD
+http://45.5.117.57:8999/play/a04o/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1188" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02v.png", E!
+http://45.5.117.57:8999/play/a02v/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a01k.png", E! Entertairment HD
+http://45.5.117.57:8999/play/a01k/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="3750" logo="http://45.5.117.57:8999/playlist/tvg-logo/a033.png", Exa TV
+http://45.5.117.57:8999/play/a033/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1304" logo="http://45.5.117.57:8999/playlist/tvg-logo/a01p.png", FX HD
+http://45.5.117.57:8999/play/a01p/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03n.png", HOLA! TV HD
+http://45.5.117.57:8999/play/a03n/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="288" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02f.png", HTV
+http://45.5.117.57:8999/play/a02f/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1455" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02z.png", History Channel
+http://45.5.117.57:8999/play/a02z/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1456" logo="http://45.5.117.57:8999/playlist/tvg-logo/a01e.png", History HD
+http://45.5.117.57:8999/play/a01e/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2724" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03e.png", Home & Health HD
+http://45.5.117.57:8999/play/a03e/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="59" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03y.png", ID
+http://45.5.117.57:8999/play/a03y/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1200" logo="http://45.5.117.57:8999/playlist/tvg-logo/a012.png", LIFE TIME
+http://45.5.117.57:8999/play/a012/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02d.png", Latin America Sport
+http://45.5.117.57:8999/play/a02d/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02i.png", Multicinema
+http://45.5.117.57:8999/play/a02i/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="292" logo="http://45.5.117.57:8999/playlist/tvg-logo/a045.png", Multipremier
+http://45.5.117.57:8999/play/a045/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="207" logo="http://45.5.117.57:8999/playlist/tvg-logo/a04k.png", Nat Geo HD
+http://45.5.117.57:8999/play/a04k/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="56" logo="http://45.5.117.57:8999/playlist/tvg-logo/a011.png", National Geographic
+http://45.5.117.57:8999/play/a011/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a04l.png", Paramount HD
+http://45.5.117.57:8999/play/a04l/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="3782" logo="http://45.5.117.57:8999/playlist/tvg-logo/a025.png", RCN Novelas
+http://45.5.117.57:8999/play/a025/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a0f2.png", SKY LIGA ALEMANA
+http://45.5.117.57:8999/play/a0f2/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="188" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02t.png", SONY
+http://45.5.117.57:8999/play/a02t/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="530" logo="http://45.5.117.57:8999/playlist/tvg-logo/a037.png", SONY HD
+http://45.5.117.57:8999/play/a037/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="383" logo="http://45.5.117.57:8999/playlist/tvg-logo/a00y.png", SPACE
+http://45.5.117.57:8999/play/a00y/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2896" logo="http://45.5.117.57:8999/playlist/tvg-logo/a04e.png", SPACE HD
+http://45.5.117.57:8999/play/a04e/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="177" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03v.png", STAR CHANNEL
+http://45.5.117.57:8999/play/a03v/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="177" logo="http://45.5.117.57:8999/playlist/tvg-logo/a035.png", STAR CHANNEL HD
+http://45.5.117.57:8999/play/a035/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="4696" logo="http://45.5.117.57:8999/playlist/tvg-logo/a01u.png", Star TVE HD
+http://45.5.117.57:8999/play/a01u/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1966" logo="http://45.5.117.57:8999/playlist/tvg-logo/a0gt.png", TELEHIT
+http://45.5.117.57:8999/play/a0gt/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1052" logo="http://45.5.117.57:8999/playlist/tvg-logo/a017.png", TNT
+http://45.5.117.57:8999/play/a017/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2900" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03c.png", TNT HD
+http://45.5.117.57:8999/play/a03c/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a010.png", TNT Novelas
+http://45.5.117.57:8999/play/a010/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2686" logo="http://45.5.117.57:8999/playlist/tvg-logo/a00z.png", TNT Series
+http://45.5.117.57:8999/play/a00z/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="3797" logo="http://45.5.117.57:8999/playlist/tvg-logo/a04m.png", TNT Series HD
+http://45.5.117.57:8999/play/a04m/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1967" logo="http://45.5.117.57:8999/playlist/tvg-logo/a00w.png", Telemundo
+http://45.5.117.57:8999/play/a00w/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a01o.png", Telemundo HD
+http://45.5.117.57:8999/play/a01o/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03a.png", Tigo Sports HD
+http://45.5.117.57:8999/play/a03a/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2639" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02r.png", Tooncast
+http://45.5.117.57:8999/play/a02r/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03m.png", UNIVERSAL COMEDY HD
+http://45.5.117.57:8999/play/a03m/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03i.png", UNIVERSAL PREMIERE HD
+http://45.5.117.57:8999/play/a03i/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03j.png", UNIVERSAL PREMIERE O HD
+http://45.5.117.57:8999/play/a03j/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03k.png", UNIVERSAL REALITY HD
+http://45.5.117.57:8999/play/a03k/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a04q.png", Univision HD
+http://45.5.117.57:8999/play/a04q/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2903" logo="http://45.5.117.57:8999/playlist/tvg-logo/a036.png", WARNER HD
+http://45.5.117.57:8999/play/a036/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2557" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02u.png", Warner
+http://45.5.117.57:8999/play/a02u/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" group="INFANTIL", DISNEY JR
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0bz&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="40" group="INFANTIL", CARTOON NETWORK
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0c0&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="322" group="INFANTIL", NICK JR
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0ck&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2505" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03s.png", Discovery Kids
+http://45.5.117.57:8999/play/a03s/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="19" logo="http://45.5.117.57:8999/playlist/tvg-logo/a03u.png", Disney
+http://45.5.117.57:8999/play/a03u/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="322" logo="http://45.5.117.57:8999/playlist/tvg-logo/a00r.png", Nick Jr
+http://45.5.117.57:8999/play/a00r/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2719" logo="http://45.5.117.57:8999/playlist/tvg-logo/a05p.png", CARTOON NETWORK HD
+http://45.5.117.57:8999/play/a05p/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2540" group="DEPORTES", ESPN
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a091&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="355" group="DEPORTES", ESPN 3
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0c3&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="344" group="DEPORTES", ESPN 2
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a092&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="170" group="DEPORTES", FOX SPORTS 2
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0oz&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="805" group="DEPORTES", NBA
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0kj&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="3628" group="DEPORTES", TVC DEPORTES
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0mj&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="4657" group="DEPORTES", espn extra
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0kf&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02a.png", Claro Sports 2 SD / TUDN USA
+http://45.5.117.57:8999/play/a02a/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a0f7.png", Deportes TVC - HND
+http://45.5.117.57:8999/play/a0f7/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2540" logo="http://45.5.117.57:8999/playlist/tvg-logo/a031.png", ESPN
+http://45.5.117.57:8999/play/a031/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2540" logo="http://45.5.117.57:8999/playlist/tvg-logo/a0fx.png", ESPN
+http://45.5.117.57:8999/play/a0fx/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a01g.png", ESPN  4 HD
+http://45.5.117.57:8999/play/a01g/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="3746" logo="http://45.5.117.57:8999/playlist/tvg-logo/a04h.png", ESPN 2 HD
+http://45.5.117.57:8999/play/a04h/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="355" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02b.png", ESPN 3
+http://45.5.117.57:8999/play/a02b/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="357" logo="http://45.5.117.57:8999/playlist/tvg-logo/a04i.png", ESPN 3 HD
+http://45.5.117.57:8999/play/a04i/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1432" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02c.png", ESPN 4
+http://45.5.117.57:8999/play/a02c/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a0fw.png", ESPN 5  HD
+http://45.5.117.57:8999/play/a0fw/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a013.png", ESPN 6
+http://45.5.117.57:8999/play/a013/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1263" logo="http://45.5.117.57:8999/playlist/tvg-logo/a04g.png", ESPN HD
+http://45.5.117.57:8999/play/a04g/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="179" logo="http://45.5.117.57:8999/playlist/tvg-logo/a058.png", FOX SPORTS 2 HD
+http://45.5.117.57:8999/play/a058/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="3804" logo="http://45.5.117.57:8999/playlist/tvg-logo/a04t.png", TUDN
+http://45.5.117.57:8999/play/a04t/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a0ef.png", TUDN CA
+http://45.5.117.57:8999/play/a0ef/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" group="NOTICIAS", FORMULA NOTICIAS
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0be&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="NOTICIAS", milenio
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0dm&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2883" group="NOTICIAS", 12661 CNN
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0bd&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2883" group="NOTICIAS", CNN
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0dl&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="NOTICIAS", dw espa
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0nl&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a056.png", DW CHANNEL
+http://45.5.117.57:8999/play/a056/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1330" group="PELÍCULAS", HBO
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0c5&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="1330" group="PELÍCULAS", HBO +
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0cv&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2625" group="PELÍCULAS", STUDIO UNIVERSAL
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0bh&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="1326" group="PELÍCULAS", CINEMAX
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a093&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="PELÍCULAS", D pelicula
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0nn&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="935" group="PELÍCULAS", HBO 2
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0ct&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2584" group="PELÍCULAS", HBO FAMILY
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0cu&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2725" group="PELÍCULAS", HBO MUNDI
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0jj&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2583" group="PELÍCULAS", HBO SIGNATURE
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a0ji&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="2587" group="PELÍCULAS", HBO XTREME
+http://tecnotv.club/23mar/phpcode/ssiptv.php?c=a096&token=tecnotokenplustv230516F&f=.m3u8
+#EXTINF:0 type="favorites" channelId="1952" logo="http://45.5.117.57:8999/playlist/tvg-logo/a0ej.png", DE PELICULA
+http://45.5.117.57:8999/play/a0ej/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="333" logo="http://45.5.117.57:8999/playlist/tvg-logo/a02g.png", Golden
+http://45.5.117.57:8999/play/a02g/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a0gm.png", Golden Premiere 2 HD
+http://45.5.117.57:8999/play/a0gm/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a0gl.png", Golden Premiere HD
+http://45.5.117.57:8999/play/a0gl/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2584" logo="http://45.5.117.57:8999/playlist/tvg-logo/a05t.png", HBO Family HD
+http://45.5.117.57:8999/play/a05t/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="1330" logo="http://45.5.117.57:8999/playlist/tvg-logo/a05q.png", HBO HD
+http://45.5.117.57:8999/play/a05q/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2585" logo="http://45.5.117.57:8999/playlist/tvg-logo/a05s.png", HBO Plus HD
+http://45.5.117.57:8999/play/a05s/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2587" logo="http://45.5.117.57:8999/playlist/tvg-logo/a05u.png", HBO XTREME
+http://45.5.117.57:8999/play/a05u/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="935" logo="http://45.5.117.57:8999/playlist/tvg-logo/a05r.png", HBO2 HD
+http://45.5.117.57:8999/play/a05r/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="-1" logo="http://45.5.117.57:8999/playlist/tvg-logo/a01r.png", Sony Movies HD
+http://45.5.117.57:8999/play/a01r/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2625" logo="http://45.5.117.57:8999/playlist/tvg-logo/a048.png", Studio Universal
+http://45.5.117.57:8999/play/a048/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
+#EXTINF:0 type="favorites" channelId="2147" logo="http://45.5.117.57:8999/playlist/tvg-logo/a01i.png", Studio Universal HD
+http://45.5.117.57:8999/play/a01i/index.m3u8?fbclid=IwdGRleAQw-RVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEel-Zo3Yc4oW799QBy6GudObs_i55oqNAI2KEo3kXJHzwEifpWtMrfTarPb4Q_aem_5lO_YHAESSvFWBIkDfPbSA
